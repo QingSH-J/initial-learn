@@ -1,0 +1,20 @@
+server:
+  port: "8080"
+  mode: "debug"
+
+database:
+  host: "127.0.0.1"
+  port: "3307"
+  user: "appuser"
+  password: "apppass"
+  name: "myapp"
+
+log:
+  level: "info"
+  format: "json"
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: ""
+  db: 0
